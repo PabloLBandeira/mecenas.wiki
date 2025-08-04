@@ -15,6 +15,7 @@ Mecenas é uma aplicação web que conecta artistas e compradores de arte atrav�
 
 ### Documentação
 Use o menu lateral para ler sobre:
+- Requisitos RF e RNF
 - Casos de uso
 - Entidades do sistema
 - Fluxos de usuário
