@@ -20,4 +20,3 @@ Use o menu lateral para ler sobre:
 - Entidades do sistema
 - Fluxos de usuário
 - Pendências e melhorias
-- Considerações de segurança
